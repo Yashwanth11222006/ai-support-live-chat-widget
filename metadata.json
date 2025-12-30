@@ -1,0 +1,5 @@
+{
+  "name": "AI Support Live Chat Widget",
+  "description": "A production-grade, reliable live chat interface for AI customer support featuring persistent sessions, message history, and robust error handling.",
+  "requestFramePermissions": []
+}
